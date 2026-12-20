@@ -30,5 +30,4 @@ The Student Attendance Management System is a Python-based application developed
 ## Project Purpose
 This project helps simplify student attendance management and reduces manual record-keeping.
 
-## Developed For
-MCA First Year Project
+
